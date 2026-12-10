@@ -1,0 +1,40 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Uploads
+backend/uploads/
+
+# Database backups
+*.dump
+*.sql
+
+# Frontend dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+*.backup
+*-backup.*
+*backup*.tsx
+
+# Debug logs
+*.log
+pytest_error.txt
+
+# Build artifacts
+*.tsbuildinfo
